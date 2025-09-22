@@ -39,7 +39,7 @@ A comprehensive comparison between Graph Neural Networks (GNN) and Autoencoders 
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/sonsaleaniket/aiml-compare-gnn-autoencoder.git
 cd aiml_compare_gnn_autoencoder
 ```
 
